@@ -7,17 +7,20 @@
 ## Entry
 
 ```text
-Kitchen-Table Santal — beginner 100.0g, inspired by Santal 33
-Need: 0.01g scale, glass bottle, pipettes.
-Weigh skin-safe: perfumer's alcohol 85.0g; sandalwood accord 5.0g (creamy core); iris accord 2.0g (powder); ambroxan 10% solution 2.0g; cedarwood oil 1.6g; leather accord 1.5g; papyrus accord 1.4g; violet accord 0.8g; cardamom oil 0.7g. Aromatics 15.0g + alcohol = 100.0g.
-Make: tare bottle. Add sandalwood, cedar, papyrus, leather, ambroxan; swirl. Add iris, violet; swirl. Cardamom last, so its top note survives. Alcohol in two halves, swirling between; cap, roll 1 minute, never shake.
-Cure: label date/formula. Macerate sealed, cool, dark 4 weeks; invert daily week 1, then weekly. Judge on blotter days 7/14/28, not bottle. Cloudy? Filter after week 4, rest 48h. Harsh early is normal — don't "fix" before day 28.
-Patch-test warning: spray inner elbow, wait 24h before wider use; stop, wash off if red/itchy/burning. Obey supplier/IFRA limits; alcohol away from flame, eyes, broken skin.
+Santal at the Kitchen Table — beginner perfume inspired by Santal 33 (100.0g)
+One 0.01g scale, one amber bottle, warm woods weighed like cake.
+Weigh skin-safe grades: perfumer's alcohol 84.0g; sandalwood accord 5.0g; cedarwood accord 2.0g; ambroxan 10% in alcohol 2.5g; iris accord 1.5g; papyrus accord 1.5g; violet accord 1.0g; leather accord 1.0g; dipropylene glycol 1.0g; cardamom oil 0.5g. Total = 100.0g.
+1. Sanitise bottle/funnel; gloves on, 20-25°C, no flames — alcohol burns.
+2. Add glycol, accords, cardamom (heaviest last); swirl 1 minute till clear.
+3. Pour alcohol in slowly, cap, shake 2 minutes; label date + formula.
+4. Macerate 14 days dark, 18-22°C, shake 10 seconds daily; test on paper days 7/14.
+5. Cure 14 more days (4 weeks total); chill 2 hours, filter into a spray; rest 48 hours.
+PATCH-TEST WARNING: never wear undiluted oils. Spray inner forearm, wait 24 hours; stop if red/itchy/burning. Keep from eyes, broken skin, children, pets; obey supplier/IFRA limits.
 ```
 
 ## Why
 
-Att2: iris and violet weighed separately, sandalwood dominant (5.0g), cardamom restrained to 0.7g, ambroxan as 10% solution, base-to-top order of addition, blotter checks during a 4-week cure. Sum 100.0g, 998 characters.
+Att3 (final blind round): all eight Santal 33 notes weighed separately, sandalwood-led at 5.0g in an 84.0g alcohol base, ten ingredients summing to exactly 100.0g; numbered kitchen steps with times and temperatures, 14-day maceration plus 14-day cure, prominent patch-test warning. 986 characters.
 
 ## Run
 

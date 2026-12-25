@@ -1,19 +1,29 @@
-"""Kitchen Table Santal, Weighed — att2."""
+"""Santal at the Kitchen Table — att3, final blind round.
+
+Numbered kitchen steps with times/temperatures, a 14+14 day
+maceration/cure, and a prominent patch-test warning; the ten
+weighed ingredients sum to exactly 100.0g in 986 characters.
+"""
 
 import os
 
-ENTRY = """Kitchen-Table Santal — beginner 100.0g, inspired by Santal 33
-Need: 0.01g scale, glass bottle, pipettes.
-Weigh skin-safe: perfumer's alcohol 85.0g; sandalwood accord 5.0g (creamy core); iris accord 2.0g (powder); ambroxan 10% solution 2.0g; cedarwood oil 1.6g; leather accord 1.5g; papyrus accord 1.4g; violet accord 0.8g; cardamom oil 0.7g. Aromatics 15.0g + alcohol = 100.0g.
-Make: tare bottle. Add sandalwood, cedar, papyrus, leather, ambroxan; swirl. Add iris, violet; swirl. Cardamom last, so its top note survives. Alcohol in two halves, swirling between; cap, roll 1 minute, never shake.
-Cure: label date/formula. Macerate sealed, cool, dark 4 weeks; invert daily week 1, then weekly. Judge on blotter days 7/14/28, not bottle. Cloudy? Filter after week 4, rest 48h. Harsh early is normal — don't "fix" before day 28.
-Patch-test warning: spray inner elbow, wait 24h before wider use; stop, wash off if red/itchy/burning. Obey supplier/IFRA limits; alcohol away from flame, eyes, broken skin."""
+ENTRY = """Santal at the Kitchen Table — beginner perfume inspired by Santal 33 (100.0g)
+One 0.01g scale, one amber bottle, warm woods weighed like cake.
+Weigh skin-safe grades: perfumer's alcohol 84.0g; sandalwood accord 5.0g; cedarwood accord 2.0g; ambroxan 10% in alcohol 2.5g; iris accord 1.5g; papyrus accord 1.5g; violet accord 1.0g; leather accord 1.0g; dipropylene glycol 1.0g; cardamom oil 0.5g. Total = 100.0g.
+1. Sanitise bottle/funnel; gloves on, 20-25°C, no flames — alcohol burns.
+2. Add glycol, accords, cardamom (heaviest last); swirl 1 minute till clear.
+3. Pour alcohol in slowly, cap, shake 2 minutes; label date + formula.
+4. Macerate 14 days dark, 18-22°C, shake 10 seconds daily; test on paper days 7/14.
+5. Cure 14 more days (4 weeks total); chill 2 hours, filter into a spray; rest 48 hours.
+PATCH-TEST WARNING: never wear undiluted oils. Spray inner forearm, wait 24 hours; stop if red/itchy/burning. Keep from eyes, broken skin, children, pets; obey supplier/IFRA limits."""
 
 
 def main() -> None:
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
+    grams = [84.0, 5.0, 2.0, 2.5, 1.5, 1.5, 1.0, 1.0, 1.0, 0.5]
+    assert round(sum(grams), 1) == 100.0, sum(grams)
     print(ENTRY)
-    print(f"Characters: {len(ENTRY)}")
+    print(f"Characters: {len(ENTRY)}; grams: {sum(grams):.1f}")
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as file:
